@@ -317,10 +317,9 @@ if (app) {
     <h2>センサデータ</h2>
     <div class="link-row">
         <div class="link-item">
-            <a href="https://kitsunezaki.vercel.app/data" target="_blank" rel="noopener noreferrer">
+            <a href="https://mirunezaki.vercel.app/data" target="_blank" rel="noopener noreferrer">
                 みるねざき はこちら
             </a>
-            <span class="link-note">↑機能追加中です！ぜひご確認ください</span>
         </div>
         <a href="https://sensors-data-stable.vercel.app/" target="_blank" rel="noopener noreferrer">
             宮城県水産高校のみなさまへ

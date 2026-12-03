@@ -318,7 +318,7 @@ if (app) {
     <div class="link-row">
         <div class="link-item">
             <a href="https://mirunezaki.vercel.app/data" target="_blank" rel="noopener noreferrer">
-                みるねざき はこちら
+                みるねざき はこちら！
             </a>
         </div>
         <a href="https://sensors-data-stable.vercel.app/" target="_blank" rel="noopener noreferrer">
